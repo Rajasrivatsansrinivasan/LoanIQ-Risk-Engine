@@ -1,0 +1,338 @@
+[
+  {
+    "addr_state":"AZ",
+    "risk_band":"A Low Risk",
+    "exposure":1867612.0,
+    "avg_pd":0.1246300743,
+    "loans":172
+  },
+  {
+    "addr_state":"AZ",
+    "risk_band":"B Moderate Risk",
+    "exposure":6672973.0,
+    "avg_pd":0.2667382438,
+    "loans":382
+  },
+  {
+    "addr_state":"AZ",
+    "risk_band":"C Elevated Risk",
+    "exposure":9293187.0,
+    "avg_pd":0.4444082353,
+    "loans":413
+  },
+  {
+    "addr_state":"AZ",
+    "risk_band":"D High Risk",
+    "exposure":7146060.0,
+    "avg_pd":0.6660328205,
+    "loans":259
+  },
+  {
+    "addr_state":"CA",
+    "risk_band":"A Low Risk",
+    "exposure":1683220.0,
+    "avg_pd":0.1244089069,
+    "loans":150
+  },
+  {
+    "addr_state":"CA",
+    "risk_band":"B Moderate Risk",
+    "exposure":5607675.0,
+    "avg_pd":0.2700836758,
+    "loans":379
+  },
+  {
+    "addr_state":"CA",
+    "risk_band":"C Elevated Risk",
+    "exposure":9266550.0,
+    "avg_pd":0.4468210734,
+    "loans":411
+  },
+  {
+    "addr_state":"CA",
+    "risk_band":"D High Risk",
+    "exposure":8725449.0,
+    "avg_pd":0.6682150738,
+    "loans":332
+  },
+  {
+    "addr_state":"FL",
+    "risk_band":"A Low Risk",
+    "exposure":1284684.0,
+    "avg_pd":0.1278612534,
+    "loans":108
+  },
+  {
+    "addr_state":"FL",
+    "risk_band":"B Moderate Risk",
+    "exposure":4703305.0,
+    "avg_pd":0.2702702782,
+    "loans":298
+  },
+  {
+    "addr_state":"FL",
+    "risk_band":"C Elevated Risk",
+    "exposure":9748022.0,
+    "avg_pd":0.4462156816,
+    "loans":469
+  },
+  {
+    "addr_state":"FL",
+    "risk_band":"D High Risk",
+    "exposure":10181259.0,
+    "avg_pd":0.6932263923,
+    "loans":376
+  },
+  {
+    "addr_state":"GA",
+    "risk_band":"A Low Risk",
+    "exposure":2132951.0,
+    "avg_pd":0.1200022889,
+    "loans":159
+  },
+  {
+    "addr_state":"GA",
+    "risk_band":"B Moderate Risk",
+    "exposure":5961186.0,
+    "avg_pd":0.2699534984,
+    "loans":370
+  },
+  {
+    "addr_state":"GA",
+    "risk_band":"C Elevated Risk",
+    "exposure":10026694.0,
+    "avg_pd":0.4432311851,
+    "loans":451
+  },
+  {
+    "addr_state":"GA",
+    "risk_band":"D High Risk",
+    "exposure":7611418.0,
+    "avg_pd":0.6745169183,
+    "loans":281
+  },
+  {
+    "addr_state":"IL",
+    "risk_band":"A Low Risk",
+    "exposure":3157541.0,
+    "avg_pd":0.1253766315,
+    "loans":244
+  },
+  {
+    "addr_state":"IL",
+    "risk_band":"B Moderate Risk",
+    "exposure":8179317.0,
+    "avg_pd":0.2647638789,
+    "loans":462
+  },
+  {
+    "addr_state":"IL",
+    "risk_band":"C Elevated Risk",
+    "exposure":8899947.0,
+    "avg_pd":0.4389972862,
+    "loans":381
+  },
+  {
+    "addr_state":"IL",
+    "risk_band":"D High Risk",
+    "exposure":5478348.0,
+    "avg_pd":0.6598285022,
+    "loans":197
+  },
+  {
+    "addr_state":"NC",
+    "risk_band":"A Low Risk",
+    "exposure":2596877.0,
+    "avg_pd":0.1146445106,
+    "loans":224
+  },
+  {
+    "addr_state":"NC",
+    "risk_band":"B Moderate Risk",
+    "exposure":7419247.0,
+    "avg_pd":0.2665405114,
+    "loans":441
+  },
+  {
+    "addr_state":"NC",
+    "risk_band":"C Elevated Risk",
+    "exposure":8939327.0,
+    "avg_pd":0.4409322697,
+    "loans":380
+  },
+  {
+    "addr_state":"NC",
+    "risk_band":"D High Risk",
+    "exposure":6105826.0,
+    "avg_pd":0.6756415603,
+    "loans":205
+  },
+  {
+    "addr_state":"NJ",
+    "risk_band":"A Low Risk",
+    "exposure":1441571.0,
+    "avg_pd":0.1252971705,
+    "loans":115
+  },
+  {
+    "addr_state":"NJ",
+    "risk_band":"B Moderate Risk",
+    "exposure":5096861.0,
+    "avg_pd":0.2738177193,
+    "loans":332
+  },
+  {
+    "addr_state":"NJ",
+    "risk_band":"C Elevated Risk",
+    "exposure":9836335.0,
+    "avg_pd":0.4455777883,
+    "loans":456
+  },
+  {
+    "addr_state":"NJ",
+    "risk_band":"D High Risk",
+    "exposure":9454179.0,
+    "avg_pd":0.6719507705,
+    "loans":361
+  },
+  {
+    "addr_state":"NY",
+    "risk_band":"A Low Risk",
+    "exposure":1665225.0,
+    "avg_pd":0.1165151424,
+    "loans":148
+  },
+  {
+    "addr_state":"NY",
+    "risk_band":"B Moderate Risk",
+    "exposure":5917277.0,
+    "avg_pd":0.2712271994,
+    "loans":374
+  },
+  {
+    "addr_state":"NY",
+    "risk_band":"C Elevated Risk",
+    "exposure":9878673.0,
+    "avg_pd":0.4444764266,
+    "loans":441
+  },
+  {
+    "addr_state":"NY",
+    "risk_band":"D High Risk",
+    "exposure":8268319.0,
+    "avg_pd":0.662953386,
+    "loans":300
+  },
+  {
+    "addr_state":"OH",
+    "risk_band":"A Low Risk",
+    "exposure":1292203.0,
+    "avg_pd":0.123072758,
+    "loans":114
+  },
+  {
+    "addr_state":"OH",
+    "risk_band":"B Moderate Risk",
+    "exposure":4902375.0,
+    "avg_pd":0.2669176914,
+    "loans":323
+  },
+  {
+    "addr_state":"OH",
+    "risk_band":"C Elevated Risk",
+    "exposure":8450732.0,
+    "avg_pd":0.4442253856,
+    "loans":409
+  },
+  {
+    "addr_state":"OH",
+    "risk_band":"D High Risk",
+    "exposure":10434707.0,
+    "avg_pd":0.6816621839,
+    "loans":384
+  },
+  {
+    "addr_state":"PA",
+    "risk_band":"A Low Risk",
+    "exposure":704682.0,
+    "avg_pd":0.1261081563,
+    "loans":76
+  },
+  {
+    "addr_state":"PA",
+    "risk_band":"B Moderate Risk",
+    "exposure":3535166.0,
+    "avg_pd":0.2702513831,
+    "loans":255
+  },
+  {
+    "addr_state":"PA",
+    "risk_band":"C Elevated Risk",
+    "exposure":9241032.0,
+    "avg_pd":0.4431217898,
+    "loans":447
+  },
+  {
+    "addr_state":"PA",
+    "risk_band":"D High Risk",
+    "exposure":11837011.0,
+    "avg_pd":0.6798995364,
+    "loans":434
+  },
+  {
+    "addr_state":"TX",
+    "risk_band":"A Low Risk",
+    "exposure":1094184.0,
+    "avg_pd":0.1258749649,
+    "loans":93
+  },
+  {
+    "addr_state":"TX",
+    "risk_band":"B Moderate Risk",
+    "exposure":4141230.0,
+    "avg_pd":0.2739693398,
+    "loans":278
+  },
+  {
+    "addr_state":"TX",
+    "risk_band":"C Elevated Risk",
+    "exposure":8450342.0,
+    "avg_pd":0.4474003885,
+    "loans":431
+  },
+  {
+    "addr_state":"TX",
+    "risk_band":"D High Risk",
+    "exposure":11485151.0,
+    "avg_pd":0.69264401,
+    "loans":419
+  },
+  {
+    "addr_state":"WA",
+    "risk_band":"A Low Risk",
+    "exposure":1704533.0,
+    "avg_pd":0.1235034743,
+    "loans":151
+  },
+  {
+    "addr_state":"WA",
+    "risk_band":"B Moderate Risk",
+    "exposure":5755021.0,
+    "avg_pd":0.271301875,
+    "loans":371
+  },
+  {
+    "addr_state":"WA",
+    "risk_band":"C Elevated Risk",
+    "exposure":9584199.0,
+    "avg_pd":0.4464811145,
+    "loans":434
+  },
+  {
+    "addr_state":"WA",
+    "risk_band":"D High Risk",
+    "exposure":8591573.0,
+    "avg_pd":0.6692285049,
+    "loans":310
+  }
+]

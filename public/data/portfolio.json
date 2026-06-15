@@ -1,0 +1,8 @@
+{
+  "total_exposure": 305451256.0,
+  "loan_count": 15000,
+  "avg_pd": 0.4166306239709002,
+  "default_rate": 0.03613333333333334,
+  "high_risk_exposure": 105319300.0,
+  "best_model": "logistic_regression"
+}

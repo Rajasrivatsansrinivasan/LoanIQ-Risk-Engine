@@ -1,0 +1,43 @@
+{
+  "intercept": -4.25,
+  "weights": {
+    "loan_amnt": 3.5e-05,
+    "annual_inc": -6e-06,
+    "dti": 0.045,
+    "fico_range_low": -0.0065,
+    "delinq_2yrs": 0.32,
+    "inq_last_6mths": 0.2,
+    "revol_util": 0.015,
+    "open_acc": 0.01,
+    "pub_rec": 0.26,
+    "mort_acc": -0.035,
+    "emp_length_num": -0.025,
+    "term_months": 0.013
+  },
+  "categorical": {
+    "purpose": {
+      "small_business": 0.42,
+      "medical": 0.2,
+      "debt_consolidation": 0.12,
+      "credit_card": -0.05
+    },
+    "home_ownership": {
+      "RENT": 0.14,
+      "OWN": -0.05,
+      "MORTGAGE": -0.1
+    },
+    "verification_status": {
+      "Verified": 0.12,
+      "Not Verified": -0.04
+    },
+    "grade": {
+      "A": -0.85,
+      "B": -0.48,
+      "C": -0.12,
+      "D": 0.22,
+      "E": 0.55,
+      "F": 0.88,
+      "G": 1.12
+    }
+  }
+}

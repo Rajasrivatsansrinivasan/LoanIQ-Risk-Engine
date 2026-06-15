@@ -1,0 +1,30 @@
+[
+  {
+    "risk_band":"A Low Risk",
+    "loans":1754,
+    "exposure":20625283.0,
+    "default_rate":0.0062713797,
+    "avg_pd":0.1225100815
+  },
+  {
+    "risk_band":"B Moderate Risk",
+    "loans":4265,
+    "exposure":67891633.0,
+    "default_rate":0.015943728,
+    "avg_pd":0.2693636065
+  },
+  {
+    "risk_band":"C Elevated Risk",
+    "loans":5123,
+    "exposure":111615040.0,
+    "default_rate":0.0314268983,
+    "avg_pd":0.4444138746
+  },
+  {
+    "risk_band":"D High Risk",
+    "loans":3858,
+    "exposure":105319300.0,
+    "default_rate":0.078278901,
+    "avg_pd":0.6762593612
+  }
+]

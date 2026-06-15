@@ -1,0 +1,32 @@
+{
+  "logistic_regression": {
+    "auc": 0.6874,
+    "ks": 0.2854,
+    "confusion_matrix": {
+      "tn": 2477,
+      "fp": 1138,
+      "fn": 56,
+      "tp": 79
+    }
+  },
+  "random_forest": {
+    "auc": 0.6785,
+    "ks": 0.2875,
+    "confusion_matrix": {
+      "tn": 3459,
+      "fp": 156,
+      "fn": 109,
+      "tp": 26
+    }
+  },
+  "gradient_boosting": {
+    "auc": 0.6714,
+    "ks": 0.2578,
+    "confusion_matrix": {
+      "tn": 3608,
+      "fp": 7,
+      "fn": 135,
+      "tp": 0
+    }
+  }
+}
