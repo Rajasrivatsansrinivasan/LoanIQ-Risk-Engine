@@ -1,9 +1,11 @@
-node_modules
-.next
-.vercel
+@"
+node_modules/
+.next/
+.vercel/
+.venv/
+__pycache__/
+*.pyc
 .env
 .env.local
-__pycache__
-*.pyc
-model_artifacts/*.joblib
 .DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
